@@ -1,68 +1,116 @@
-<<<<<<< HEAD
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
+Sistema de Pedidos de Restaurante (Laravel)
+Este é um sistema de pedidos de restaurante completo, construído com o framework Laravel. A aplicação é um sistema robusto de back-end que permite gerenciar mesas, cardápios e pedidos, integrando-se a um banco de dados para persistência e oferecendo uma interface web interativa.
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+O projeto utiliza a arquitetura MVC (Model-View-Controller) do Laravel para garantir uma separação clara de responsabilidades e escalabilidade.
 
-## About Laravel
+Funcionalidades
+Gestão de Pedidos: Registre e gerencie pedidos de mesas, com status e histórico.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Gestão de Mesas: Mantenha um controle centralizado de mesas ocupadas e disponíveis.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Menu Dinâmico: Gerencie o cardápio do restaurante (itens, preços, categorias) de forma dinâmica através do banco de dados.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Interface de Usuário (Blade): Uma interface simples e funcional para o registro de pedidos.
 
-## Learning Laravel
+Tecnologias Utilizadas
+Backend: PHP, Laravel
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Banco de Dados: MySQL ou outro banco de dados relacional compatível
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Frontend: Blade (Laravel's templating engine), HTML, CSS, JavaScript
 
-## Laravel Sponsors
+Gerenciamento de Dependências: Composer (PHP), npm (JavaScript)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+Pré-requisitos
+Para rodar este projeto, certifique-se de que você tem instalado:
 
-### Premium Partners
+PHP (versão 8.1 ou superior)
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+Composer
 
-## Contributing
+Node.js e npm
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Um servidor de banco de dados (ex: MySQL, PostgreSQL)
 
-## Code of Conduct
+Instalação e Configuração
+Clone o Repositório:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+cd seu-repositorio
 
-## Security Vulnerabilities
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-## License
+Instale as Dependências do PHP:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-=======
-# restaurant-system
->>>>>>> dab1b740d72ab5550753b5bba87645af73ff9263
+composer install
+
+
+
+Configure o Ambiente:
+
+Copie o arquivo de ambiente de exemplo:
+
+cp .env.example .env
+
+
+
+Gere a chave da aplicação:
+
+php artisan key:generate
+
+
+
+Configure o Banco de Dados:
+
+Abra o arquivo .env e configure as credenciais do seu banco de dados (DB_DATABASE, DB_USERNAME, DB_PASSWORD).
+
+Rode as migrações para criar as tabelas do banco de dados:
+
+php artisan migrate
+
+
+
+Instale as Dependências do Frontend:
+
+npm install
+npm run dev
+
+
+
+Inicie o Servidor Local do Laravel:
+
+php artisan serve
+
+
+
+O servidor estará disponível em http://127.0.0.1:8000.
+
+Estrutura do Projeto
+O projeto segue a estrutura padrão do Laravel, com as seguintes pastas e arquivos-chave:
+
+app/: Contém o código principal da aplicação, incluindo controladores, modelos e provedores de serviço.
+
+app/Http/Controllers/: Gerencia as requisições web, manipulando a lógica do pedido e retornando uma resposta (view ou dados).
+
+routes/: Define todas as rotas da aplicação.
+
+routes/web.php: Define as rotas para a interface web.
+
+resources/: Contém os recursos do frontend.
+
+resources/views/: Armazena os templates Blade (.blade.php), que são a interface de usuário da aplicação.
+
+database/: Contém as configurações do banco de dados.
+
+database/migrations/: Contém os arquivos de migração que definem a estrutura do banco de dados, permitindo a criação e alteração das tabelas.
+
+public/: O ponto de entrada da sua aplicação.
+
+Contém os arquivos compilados de CSS, JavaScript e imagens acessíveis publicamente.
+
+Contribuição
+Contribuições são sempre bem-vindas! Sinta-se à vontade para abrir uma issue ou enviar um pull request.
+
+Este projeto é uma demonstração de como construir uma aplicação poderosa com um framework moderno como o Laravel.
+
+Sinta-se à vontade para modificar e expandir o código para atender às suas necessidades.
